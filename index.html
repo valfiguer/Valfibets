@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valfibets – Apuestas Deportivas Demo</title>
+  <meta name="description" content="Valfibets: plataforma demo de apuestas deportivas. Descubre cuotas, promociones y una experiencia de usuario moderna. +18 · Juego responsable.">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Valfibets – Apuestas Deportivas Demo">
+  <meta property="og:description" content="Explora cuotas, promociones y una experiencia de apuestas deportivas moderna. Demo sin dinero real.">
+  <meta property="og:image" content="assets/img/og-cover.png">
+  <meta property="og:url" content="https://valfibets.demo">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Valfibets – Apuestas Deportivas Demo">
+  <meta name="twitter:description" content="Apuestas deportivas demo. Descubre cuotas y promociones.">
+  <meta name="twitter:image" content="assets/img/og-cover.png">
+
+  <!-- Favicon placeholder -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <!-- ====== HEADER / NAV ====== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="logo" aria-label="Valfibets – Inicio">
+        <span class="logo-icon" aria-hidden="true">⚡</span>
+        <span class="logo-text">Valfibets</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list" id="nav-list">
+          <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+          <li><a href="#promos" class="nav-link">Promociones</a></li>
+          <li><a href="#cuotas" class="nav-link">Cuotas</a></li>
+          <li><a href="#como-funciona" class="nav-link">Cómo funciona</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#legal" class="nav-link">Legal</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Theme toggle -->
+        <button class="btn-icon" id="theme-toggle" aria-label="Cambiar tema claro/oscuro" type="button">
+          <span class="icon-sun" aria-hidden="true">☀️</span>
+          <span class="icon-moon" aria-hidden="true">🌙</span>
+        </button>
+
+        <a href="#promos" class="btn btn-outline btn-sm hide-mobile">Ver promociones</a>
+        <button class="btn btn-primary btn-sm" id="cta-crear-cuenta" type="button">Crear cuenta</button>
+
+        <!-- Mobile hamburger -->
+        <button class="btn-icon hamburger" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" type="button">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ====== HERO ====== -->
+    <section class="hero" id="inicio">
+      <div class="container hero-inner">
+        <h1 class="hero-title">Tu experiencia de apuestas,<br><span class="accent">reinventada.</span></h1>
+        <p class="hero-subtitle">Cuotas competitivas, promociones exclusivas y la mejor plataforma para disfrutar del deporte.</p>
+
+        <div class="hero-benefits">
+          <div class="benefit">
+            <span class="benefit-icon" aria-hidden="true">🏆</span>
+            <span class="benefit-text">Cuotas líderes</span>
+          </div>
+          <div class="benefit">
+            <span class="benefit-icon" aria-hidden="true">🎁</span>
+            <span class="benefit-text">Bonos exclusivos</span>
+          </div>
+          <div class="benefit">
+            <span class="benefit-icon" aria-hidden="true">📱</span>
+            <span class="benefit-text">100 % responsive</span>
+          </div>
+        </div>
+
+        <div class="hero-ctas">
+          <button class="btn btn-primary btn-lg" id="cta-hero" type="button">Solicitar acceso anticipado</button>
+          <a href="#cuotas" class="btn btn-outline btn-lg">Ver cuotas demo</a>
+        </div>
+
+        <p class="disclaimer-small">+18 · Juego responsable · Demo sin dinero real</p>
+      </div>
+    </section>
+
+    <!-- ====== PROMOCIONES ====== -->
+    <section class="section" id="promos">
+      <div class="container">
+        <h2 class="section-title">Promociones</h2>
+        <p class="section-subtitle">Aprovecha nuestras ofertas exclusivas. Consulta condiciones de cada promoción.</p>
+        <div class="promos-grid" id="promos-grid">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== CUOTAS DEMO ====== -->
+    <section class="section section-alt" id="cuotas">
+      <div class="container">
+        <h2 class="section-title">Cuotas en directo <span class="badge">DEMO</span></h2>
+        <p class="section-subtitle">Datos de ejemplo. Las cuotas no son reales.</p>
+
+        <div class="filter-chips" id="filter-chips" role="group" aria-label="Filtrar por deporte">
+          <!-- Rendered by JS -->
+        </div>
+
+        <div class="odds-grid" id="odds-grid">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== CÓMO FUNCIONA ====== -->
+    <section class="section" id="como-funciona">
+      <div class="container">
+        <h2 class="section-title">¿Cómo funciona?</h2>
+        <p class="section-subtitle">Empieza en 4 sencillos pasos.</p>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-number" aria-hidden="true">1</span>
+            <h3 class="step-title">Crea tu cuenta</h3>
+            <p class="step-desc">Regístrate con tu email en menos de un minuto.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-number" aria-hidden="true">2</span>
+            <h3 class="step-title">Explora eventos</h3>
+            <p class="step-desc">Navega por deportes, ligas y mercados disponibles.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-number" aria-hidden="true">3</span>
+            <h3 class="step-title">Elige tu apuesta</h3>
+            <p class="step-desc">Selecciona cuotas y define el importe que deseas apostar.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-number" aria-hidden="true">4</span>
+            <h3 class="step-title">Disfruta y cobra</h3>
+            <p class="step-desc">Sigue tus apuestas en directo y retira tus ganancias.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== CONFIANZA ====== -->
+    <section class="section section-alt" id="confianza">
+      <div class="container">
+        <h2 class="section-title">Confían en nosotros</h2>
+        <p class="section-subtitle">Seguridad, transparencia y responsabilidad.</p>
+
+        <div class="trust-grid">
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">🔒</span>
+            <h3>Seguridad SSL</h3>
+            <p>Datos protegidos con cifrado de extremo a extremo.</p>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">✅</span>
+            <h3>Juego Responsable</h3>
+            <p>Herramientas de autoexclusión y límites de depósito.</p>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true">⚖️</span>
+            <h3>Transparencia</h3>
+            <p>Cuotas claras, condiciones visibles, sin letra pequeña oculta.</p>
+          </div>
+        </div>
+
+        <div class="testimonials">
+          <h3 class="sr-only">Testimonios</h3>
+          <div class="testimonial-card">
+            <p class="testimonial-text">"La mejor interfaz que he probado. Sencilla, rápida y con cuotas muy competitivas."</p>
+            <span class="testimonial-author">— Carlos M., Madrid</span>
+          </div>
+          <div class="testimonial-card">
+            <p class="testimonial-text">"Me encanta el cashback semanal. Se nota que piensan en el usuario."</p>
+            <span class="testimonial-author">— Laura P., Barcelona</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== FAQ ====== -->
+    <section class="section" id="faq">
+      <div class="container">
+        <h2 class="section-title">Preguntas frecuentes</h2>
+        <div class="faq-list" id="faq-list">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== CAPTURA EMAIL ====== -->
+    <section class="section section-alt section-cta" id="acceso">
+      <div class="container cta-container">
+        <h2 class="section-title">¿Quieres acceso anticipado?</h2>
+        <p class="section-subtitle">Déjanos tu email y te avisamos cuando lancemos.</p>
+        <form class="email-form" id="footer-email-form" novalidate>
+          <div class="form-group">
+            <label for="footer-email" class="sr-only">Tu email</label>
+            <input type="email" id="footer-email" class="input" placeholder="tu@email.com" required autocomplete="email" aria-describedby="footer-email-error">
+            <span class="field-error" id="footer-email-error" role="alert" aria-live="polite"></span>
+          </div>
+          <button type="submit" class="btn btn-primary">Solicitar acceso</button>
+        </form>
+        <p class="disclaimer-small">No spam. Solo novedades importantes. +18.</p>
+      </div>
+    </section>
+
+    <!-- ====== LEGAL (resumen en landing) ====== -->
+    <section class="section" id="legal">
+      <div class="container">
+        <h2 class="section-title">Información legal</h2>
+        <p>Valfibets es una demo. No se realizan apuestas con dinero real. Consulta nuestros documentos legales:</p>
+        <ul class="legal-links">
+          <li><a href="legal/terms.html">Términos y condiciones</a></li>
+          <li><a href="legal/privacy.html">Política de privacidad</a></li>
+          <li><a href="legal/responsible.html">Juego responsable</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-text">Valfibets</span>
+        <p class="footer-tagline">Apuestas deportivas demo · +18</p>
+      </div>
+      <nav class="footer-nav" aria-label="Enlaces legales">
+        <a href="legal/terms.html">Términos</a>
+        <a href="legal/privacy.html">Privacidad</a>
+        <a href="legal/responsible.html">Juego responsable</a>
+      </nav>
+      <div class="footer-badge">
+        <span class="badge-18" aria-label="Solo mayores de 18 años">+18</span>
+        <span class="badge-responsible">Juega con responsabilidad</span>
+      </div>
+      <p class="footer-copy">&copy; 2026 Valfibets Demo. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- ====== MODAL: Solicitud de acceso ====== -->
+  <div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modal-close" aria-label="Cerrar modal" type="button">&times;</button>
+      <h2 id="modal-title" class="modal-heading">Solicitud de acceso anticipado</h2>
+      <p class="modal-desc">Déjanos tus datos y te avisaremos cuando estemos listos.</p>
+      <form class="email-form modal-form" id="modal-email-form" novalidate>
+        <div class="form-group">
+          <label for="modal-name">Nombre <span class="optional">(opcional)</span></label>
+          <input type="text" id="modal-name" class="input" placeholder="Tu nombre" autocomplete="name">
+        </div>
+        <div class="form-group">
+          <label for="modal-email">Email <span class="required-mark" aria-hidden="true">*</span></label>
+          <input type="email" id="modal-email" class="input" placeholder="tu@email.com" required autocomplete="email" aria-describedby="modal-email-error">
+          <span class="field-error" id="modal-email-error" role="alert" aria-live="polite"></span>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Enviar solicitud</button>
+      </form>
+      <p class="disclaimer-small">+18 · Demo · No spam</p>
+    </div>
+  </div>
+
+  <!-- ====== TOAST CONTAINER ====== -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
